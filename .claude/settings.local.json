@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(.specify/scripts/bash/create-new-feature.sh:*)",
+      "Bash(cat:*)",
+      "Bash(.specify/scripts/bash/setup-plan.sh:*)",
+      "Bash(.specify/scripts/bash/setup-tasks.sh 013-chapter-14-redesign)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "disabledMcpjsonServers": [
+    "playwright",
+    "context7"
+  ],
+  "alwaysThinkingEnabled": false,
+  "enabledMcpjsonServers": [
+    "playwright",
+    "context7"
+  ],
+  "enableAllProjectMcpServers": true
+}
